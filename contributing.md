@@ -212,4 +212,4 @@ The app runs on almost anything, but the experience varies a lot.
 
 ---
 
-*transcription-software-suite · Updated 2026-12-08 · Shared under the MIT License*
+*transcription-software-suite · Updated 2026-12-09 · Shared under the MIT License*
